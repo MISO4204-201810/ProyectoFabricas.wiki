@@ -11,7 +11,7 @@
 |**ID**| CU1 |
 |Nombre caso de uso:| Crear Cuenta|
 |Autor: | Leonardo Merchan |
-|Actor:| Biciusuario/Administrador |
+|Actor:| Usuario|
 |Resumen:| El usuario puede crear una cuenta dentro del aplicativo|
 |Precondici&oacute;n: | El actor debe tener conexion a internet|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
@@ -24,7 +24,7 @@
 |**ID**| CU2 |
 |Nombre caso de uso:| Ingresar Cuenta|
 |Autor: | Leonardo Merchan |
-|Actor:| Biciusuario/Administrador |
+|Actor:| Usuario |
 |Resumen:| El usuario puede ingresar al aplicativo mediante una cuenta existente|
 |Precondici&oacute;n: | El actor debe tener conexion a internet|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
@@ -37,7 +37,7 @@
 |**ID**| CU3 |
 |Nombre caso de uso:| Agregar Amigos|
 |Autor: | Leonardo Merchan |
-|Actor:| Biciusuario |
+|Actor:| Usuario |
 |Resumen:| El usuario puede buscar a sus amigos y agregarlos|
 |Precondici&oacute;n: | El actor debe tener conexion a internet|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
