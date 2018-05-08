@@ -28,7 +28,7 @@
 |Resumen:| El usuario puede ingresar al aplicativo mediante una cuenta existente|
 |Precondici&oacute;n: | El actor debe tener conexion a internet|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
-|                        | 2. Da click sobre el boto signin .|
+|                        | 2. Da click sobre el boto sign in .|
 |                        | 3. Ingresa los datos solicitados por el aplicativo | |
 
 ### CU Agregar Amigos
