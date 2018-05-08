@@ -1,6 +1,6 @@
 # Modulo : Gestion de Grupos
 ![Casos de uso](https://i.imgur.com/oCYpqNO.png)
-<br>
+##
 ![Gestion de grupos](https://i.imgur.com/JHXPId1.png)
 ### CU Unirse a Grupo
 | Item | Descripci&oacute;n |
@@ -15,3 +15,30 @@
 |                        | 2. Da click en el apartado de grupos.|
 |                        | 3. Selecciona uno de los grupos | |
 |                        | 4. Da click en unirse a grupo | |
+### CU Crear Grupo
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| C4 |
+|Nombre caso de uso:| Crear Grupo |
+|Autor: | Leonardo Merchan|
+|Actor:| Biciusuario |
+|Resumen:| El actor puede crear un grupo|
+|Precondici&oacute;n: | El actor debe tener un usuario valido.|
+|Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
+|                        | 2. Da click en el apartado de grupos.|
+|                        | 3. Selecciona crear nuevo grupo | |
+|                        | 4. Ingresa los datos solicitados | |
+### CU Gestionar Grupo
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| C4 |
+|Nombre caso de uso:| Gestionar Grupo |
+|Autor: | Leonardo Merchan|
+|Actor:| Biciusuario |
+|Resumen:| El actor puede gestionar el grupo creado|
+|Precondici&oacute;n: | El actor debe tener un usuario valido.|
+|Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
+|                        | 2. Da click en el apartado de grupos.|
+|                        | 3. Selecciona el grupo creado por este usuario | |
+|                        | 4. Visualiza la informacion de las personas que se encuentran en el grupo | |
+|                        | 5. Agrega, elimina o observa en detalle a uno de los miembros del grupo | |
