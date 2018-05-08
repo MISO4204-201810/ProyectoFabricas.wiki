@@ -4,7 +4,7 @@
 ### CU Subir de nivel
 |Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
-|**ID**| CU3 |
+|**ID**| CU9 |
 |Nombre caso de uso:| Subir de nivel|
 |Autor: | Leonardo Merchan |
 |Actor:| Biciusuario |
@@ -18,7 +18,7 @@
 ### CU Recibir Retos
 |Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
-|**ID**| CU3 |
+|**ID**| CU10 |
 |Nombre caso de uso:| Recibir Retos |
 |Autor: | Leonardo Merchan |
 |Actor:| Biciusuario |
@@ -33,7 +33,7 @@
 ### CU Reclamar promociones
 |Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
-|**ID**| CU3 |
+|**ID**| CU11 |
 |Nombre caso de uso:| Reclamar promociones |
 |Autor: | Leonardo Merchan |
 |Actor:| Biciusuario |
@@ -47,7 +47,7 @@
 ### CU Agregar promociones por recompensa
 |Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
-|**ID**| CU3 |
+|**ID**| CU12 |
 |Nombre caso de uso:| Agregar promociones por recompensa |
 |Autor: | Leonardo Merchan |
 |Actor:| Usuario comercial |
