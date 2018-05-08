@@ -29,7 +29,6 @@
 |                        | 3. Selecciona crear nuevo grupo | |
 |                        | 4. Ingresa los datos solicitados | |
 ## CU Gestionar Grupo
-
 | Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| C4 |
