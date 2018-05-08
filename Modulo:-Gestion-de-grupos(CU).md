@@ -9,7 +9,7 @@
 |Id caso de uso:| C4 |
 |Nombre caso de uso:| Unirse a Grupo |
 |Autor: | Leonardo Merchan|
-|Actor:| Biciusuario |
+|Actor:| Usuario Basico |
 |Resumen:| El actor puede visualizar los grupos existentes y unirse a ellos |
 |Precondici&oacute;n: | El actor debe tener un usuario valido.|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
@@ -22,7 +22,7 @@
 |Id caso de uso:| C5 |
 |Nombre caso de uso:| Crear Grupo |
 |Autor: | Leonardo Merchan|
-|Actor:| Biciusuario |
+|Actor:| Usuario Basico |
 |Resumen:| El actor puede crear un grupo|
 |Precondici&oacute;n: | El actor debe tener un usuario valido.|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
@@ -35,7 +35,7 @@
 |Id caso de uso:| C6 |
 |Nombre caso de uso:| Gestionar Grupo |
 |Autor: | Leonardo Merchan|
-|Actor:| Biciusuario |
+|Actor:| Usuario Basico |
 |Resumen:| El actor puede gestionar el grupo creado|
 |Precondici&oacute;n: | El actor debe tener un usuario valido.|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
@@ -51,7 +51,7 @@
 |Id caso de uso:| C7 |
 |Nombre caso de uso:| Unirse a evento |
 |Autor: | Leonardo Merchan|
-|Actor:| Biciusuario |
+|Actor:| Usuario Profesional |
 |Resumen:| El actor puede unirse a un evento|
 |Precondici&oacute;n: | El actor debe tener un usuario valido.|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
@@ -66,7 +66,7 @@
 |Id caso de uso:| C8 |
 |Nombre caso de uso:| Crear a evento |
 |Autor: | Leonardo Merchan|
-|Actor:| Biciusuario |
+|Actor:| Usuario Profesional |
 |Resumen:| El actor puede crear un evento|
 |Precondici&oacute;n: | El actor debe tener un usuario valido.|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
