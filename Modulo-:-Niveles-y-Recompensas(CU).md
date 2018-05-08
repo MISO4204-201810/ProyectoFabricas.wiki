@@ -7,7 +7,7 @@
 |**ID**| CU9 |
 |Nombre caso de uso:| Subir de nivel|
 |Autor: | Leonardo Merchan |
-|Actor:| Biciusuario |
+|Actor:| Usuario Basico |
 |Resumen:| El usuario puede visualizar su nivel actual|
 |Precondici&oacute;n: | El actor debe tener conexion a internet|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
@@ -21,7 +21,7 @@
 |**ID**| CU10 |
 |Nombre caso de uso:| Recibir Retos |
 |Autor: | Leonardo Merchan |
-|Actor:| Biciusuario |
+|Actor:| Usuario Profesional |
 |Resumen:| El usuario recibe una notificacion con el siguiente reto a cumplir|
 |Precondici&oacute;n: | El actor debe tener conexion a internet|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
@@ -36,7 +36,7 @@
 |**ID**| CU11 |
 |Nombre caso de uso:| Reclamar promociones |
 |Autor: | Leonardo Merchan |
-|Actor:| Biciusuario |
+|Actor:| Usuario Profesional |
 |Resumen:| El usuario puede reclamar promociones por retos cumplidos |
 |Precondici&oacute;n: | El actor debe tener conexion a internet|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
