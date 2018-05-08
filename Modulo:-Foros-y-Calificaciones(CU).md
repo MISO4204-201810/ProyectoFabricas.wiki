@@ -7,7 +7,7 @@
 |Id caso de uso:| C13 |
 |Nombre caso de uso:| Calificar  usuario |
 |Autor: | Leonardo Merchan|
-|Actor:| Biciusuario |
+|Actor:| Usuario Basio |
 |Resumen:| El actor puede calificar a otro usuario del aplicativo |
 |Precondici&oacute;n: | El actor debe tener un usuario valido.|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
@@ -22,7 +22,7 @@
 |Id caso de uso:| C14 |
 |Nombre caso de uso:| Calificar  evento |
 |Autor: | Leonardo Merchan|
-|Actor:| Biciusuario |
+|Actor:| Usuario Profesional |
 |Resumen:| El actor puede calificar un evento al que asitio |
 |Precondici&oacute;n: | El actor debe tener un usuario valido.|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
@@ -37,7 +37,7 @@
 |Id caso de uso:| C14 |
 |Nombre caso de uso:| Publicar anuncios clasificados |
 |Autor: | Leonardo Merchan|
-|Actor:| Biciusuario |
+|Actor:| Usuario Comercial |
 |Resumen:| El actor puede publicar anuncios clasificados |
 |Precondici&oacute;n: | El actor debe tener un usuario valido.|
 |Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
