@@ -28,7 +28,8 @@
 |                        | 2. Da click en el apartado de grupos.|
 |                        | 3. Selecciona crear nuevo grupo | |
 |                        | 4. Ingresa los datos solicitados | |
-### CU Gestionar Grupo
+## CU Gestionar Grupo
+
 | Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| C4 |
