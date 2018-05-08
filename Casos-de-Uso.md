@@ -1,5 +1,10 @@
 # Modulo : Manejo de Usuarios
 ![Casos de uso](https://i.imgur.com/oCYpqNO.png)
+<br>
+#Manejo de usuarios
+<br>
+![Modulo de usuarios](https://i.imgur.com/QEshEre.jpg)
+
 ### CU Crear Cuenta
 | Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
@@ -13,7 +18,7 @@
 |                        | 2. Da click sobre el boton signup .|
 |                        | 3. Ingresa los datos solicitados por el aplicativo | |
 
-### CU Crear Cuenta
+### CU Ingresar Cuenta
 | Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
 |**ID**| CU2 |
@@ -26,7 +31,7 @@
 |                        | 2. Da click sobre el boto signin .|
 |                        | 3. Ingresa los datos solicitados por el aplicativo | |
 
-### CU Crear Cuenta
+### CU Agregar Amigos
 | Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
 |**ID**| CU3 |
