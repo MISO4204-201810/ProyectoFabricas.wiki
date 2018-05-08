@@ -2,6 +2,7 @@
 ![Casos de uso](https://i.imgur.com/oCYpqNO.png)
 ##
 ![Gestion de grupos](https://i.imgur.com/JHXPId1.png)
+## Kernel
 ### CU Unirse a Grupo
 | Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
@@ -42,3 +43,5 @@
 |                        | 3. Selecciona el grupo creado por este usuario | |
 |                        | 4. Visualiza la informacion de las personas que se encuentran en el grupo | |
 |                        | 5. Agrega, elimina o observa en detalle a uno de los miembros del grupo | |
+
+##Optional
