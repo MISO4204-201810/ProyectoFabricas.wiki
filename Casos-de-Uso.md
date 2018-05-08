@@ -1,4 +1,4 @@
-# Casos de uso
+# Modulo : Manejo de Usuarios
 ![Casos de uso](https://i.imgur.com/oCYpqNO.png)
 ### CU Crear Cuenta
 | Item | Descripci&oacute;n |
